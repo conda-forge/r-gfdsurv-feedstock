@@ -3,7 +3,7 @@
 
 package:
   name: r-gfdsurv
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 834b4e585203c8fca577113f0fb9ab9abd9c420e4991a521091890e04522e7bf
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
